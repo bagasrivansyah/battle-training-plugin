@@ -1,0 +1,4 @@
+node_modules/
+.battle-training/
+*.key
+replays/

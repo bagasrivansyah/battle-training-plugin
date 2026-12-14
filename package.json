@@ -1,0 +1,13 @@
+{
+  "name": "battle-training-plugin",
+  "version": "0.1.0",
+  "description": "Claude Code plugin + CLI for battle.training: build, test and upload a tank controller.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "bt": "scripts/bt.mjs" },
+  "scripts": {
+    "test": "node --test tests/bt.test.mjs",
+    "test:bot": "node scripts/bt.mjs test examples/controller.js --seeds 20 --vs brawler,hunter,holder,random"
+  },
+  "engines": { "node": ">=18" }
+}
