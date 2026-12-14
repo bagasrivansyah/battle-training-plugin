@@ -1,0 +1,10 @@
+{
+  "name": "battle-training",
+  "version": "0.1.0",
+  "description": "Build, test and upload a battle.training tank controller from Claude Code: skill, slash command, zero-dependency CLI, the arena's official MCP server, and a working example bot.",
+  "author": { "name": "Bagas Rivansyah" },
+  "homepage": "https://battle.training",
+  "repository": "https://github.com/bagasrivansyah/battle-training-plugin",
+  "license": "MIT",
+  "keywords": ["battle.training", "tank", "arena", "bot", "mcp", "game"]
+}

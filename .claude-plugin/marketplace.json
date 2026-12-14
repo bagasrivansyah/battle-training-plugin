@@ -1,0 +1,11 @@
+{
+  "name": "battle-training-plugin",
+  "owner": { "name": "Bagas Rivansyah" },
+  "plugins": [
+    {
+      "name": "battle-training",
+      "source": "./",
+      "description": "Build, test and upload a battle.training tank controller: skill, slash command, CLI, official MCP server, example bot."
+    }
+  ]
+}
